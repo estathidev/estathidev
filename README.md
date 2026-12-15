@@ -1,25 +1,34 @@
 <h1 align="center">Thiago Roberto Alves</h1>
 
-<h3 align="center">Estatística e Ciência de Dados | Automação de Processos</h3>
+<h3 align="center">Estatística e Ciência de Dados | R, Python e SQL | IA Generativa</h3>
 
 <p align="center">
-  Estudante de Estatística e Ciência de Dados na Universidade Federal do Paraná (UFPR). Atuo na transformação de dados brutos em inteligência acionável e na automação de fluxos de trabalho. Possuo forte rigor analítico e foco na resolução de problemas complexos por meio de programação e modelagem quantitativa.
+  Graduando em Estatística e Ciência de Dados na UFPR, com o 4º período concluído e formação prevista para 2028. Estagiário na Solution IPD e integrante do PET Estatística. Desenvolvo pipelines de dados, modelos estatísticos, dashboards em Next.js e Shiny e relatórios reproduzíveis, e integro assistentes de IA generativa ao desenvolvimento de código.
 </p>
 
 <p align="center">
-  <a href="curriculo.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/-Visualizar_Currículo-2b3a4a?style=for-the-badge&logo=Read-the-Docs&logoColor=white" alt="Visualizar Currículo">
+  <a href="https://github.com/estathidev/estathidev/blob/main/curriculo.pdf">
+    <img src="https://img.shields.io/badge/-Visualizar_Curr%C3%ADculo-2b3a4a?style=for-the-badge&logo=Read-the-Docs&logoColor=white" alt="Visualizar Currículo">
   </a>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/estathidev/estathidev/main/curriculo.pdf">Abrir / baixar PDF</a> ·
+  <a href="https://www.linkedin.com/in/thiago-roberto-alves">LinkedIn</a> ·
+  <a href="https://lattes.cnpq.br/2001001221526570">Lattes</a> ·
+  <a href="mailto:nevoheiro@gmail.com">E-mail</a>
 </p>
 
 ---
 
 ### 📌 Perfil Profissional
 
-- **Foco de Atuação:** Automação de dados e construção de soluções analíticas.
-- **Aprimoramento Contínuo:** Modelagem Matemática, Estatística Avançada e Machine Learning.
-- **Experiência Técnica:** R (Shiny, tidyverse), SQL Avançado (CTEs, Window Functions), JavaScript e Google Apps Script.
-- **Contato:** [LinkedIn](https://linkedin.com/in/thiago-roberto-alves) | [nevoheiro@gmail.com](mailto:nevoheiro@gmail.com)
+- **Foco de Atuação:** Ciência de Dados, modelagem estatística e automação de análises.
+- **Projetos:** Pipelines de dados meteorológicos, base analítica nacional em DuckDB/Parquet, limiares de precipitação e avaliação de modelos de regressão logística.
+- **Experiência Técnica:** R, Python, SQL, PostgreSQL/PostGIS, MongoDB, Next.js, Shiny e Quarto.
+- **IA Generativa:** Codex no VS Code e Positron; Gemini no Antigravity.
+- **Comunicação Científica:** Apresentação oral na 70ª RBRAS sobre modelagem de limiares de precipitação com distribuição Tweedie.
+- **Contato:** [LinkedIn](https://www.linkedin.com/in/thiago-roberto-alves) | [nevoheiro@gmail.com](mailto:nevoheiro@gmail.com)
 
 ---
 
@@ -30,9 +39,19 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/Shiny-13B5EA?style=for-the-badge&logo=r&logoColor=white" alt="Shiny" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Apps Script" />
 </p>
+
+<details>
+<summary>Como atualizar e gerar o currículo</summary>
+
+O HTML é a fonte editável. As instruções estão no [guia de renderização](https://github.com/estathidev/estathidev/blob/main/docs/gerar-curriculo.md).
+
+</details>
 
 ---
 

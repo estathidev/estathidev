@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thiago Roberto Alves - Currículo</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiago Roberto Alves — Currículo</title>
+<style>
         /* Resets básicos e configurações globais */
         * { box-sizing: border-box; margin: 0; padding: 0; }
         
@@ -214,145 +213,113 @@
         @media print {
             .btn-pdf { display: none !important; }
         }
-    </style>
     
-    <!-- Biblioteca html2pdf -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+        /* Ajustes para o conteúdo atualizado, preservando a identidade original. */
+        .sidebar { overflow-wrap: anywhere; }
+        .sidebar .location { text-align: center; color: #d3dce4; font-size: .9em; }
+        .sidebar ul { line-height: 1.45; }
+        .sidebar ul li { margin-bottom: 10px; }
+        .sidebar h3 { font-size: 1em; }
+        .main h1 { font-size: 2.1em; }
+        .item h4 { margin-top: 10px; }
+        .item h4:first-child { margin-top: 0; }
+        .item > p { margin-bottom: 5px; }
+        .item .meta { font-style: normal; }
+        .card { break-inside: avoid; }
+        @media print {
+            body { font-size: 13px; }
+            .page { min-height: 297mm; }
+            .main { padding: 18px 20px; }
+            .sidebar { padding: 20px 13px; }
+            .sidebar img { width: 105px; height: 105px; }
+            .card { padding: 11px 14px; }
+            .item p, .item ul { font-size: 1em; line-height: 1.38; }
+            .item .meta { font-size: .92em; }
+            .sidebar ul { font-size: 1em; }
+        }
+        @media screen and (min-width: 651px) {
+            body { font-size: 13px; }
+            .page { width: 210mm; max-width: 100%; min-height: 297mm; }
+            .main { padding: 18px 20px; }
+            .sidebar { padding: 20px 13px; }
+            .sidebar img { width: 105px; height: 105px; }
+            .card { padding: 11px 14px; }
+            .item p, .item ul { font-size: 1em; line-height: 1.38; }
+            .item .meta { font-size: .92em; }
+            .sidebar ul { font-size: 1em; }
+        }
+        @media screen and (max-width: 650px) {
+            body { padding: 0; }
+            .page { width: 100%; }
+            .content-wrapper { flex-direction: column; }
+            .sidebar, .main { width: 100%; }
+            .main { padding: 20px; }
+        }
+</style>
 </head>
 <body>
-
-<!-- Botão para gerar PDF -->
-<button class="btn-pdf" onclick="gerarPDF()">
-    <i class="fas fa-file-download"></i> Baixar PDF
-</button>
-
+<button class="btn-pdf" type="button" onclick="window.print()">Imprimir / Salvar PDF</button>
 <div class="page" id="curriculo-conteudo">
-    <!-- Faixa branca no topo de ponta a ponta -->
-    <div class="top-band"></div>
-
-    <div class="content-wrapper">
-        <!-- Barra Lateral -->
-        <div class="sidebar">
-            <img src="https://github.com/estathidev.png" alt="Foto de Perfil Thiago Roberto Alves">
-            
-            <h3>Contato</h3>
-            <ul>
-                <li><a href="mailto:nevoheiro@gmail.com"><i class="fas fa-envelope"></i>nevoheiro@gmail.com</a></li>
-                <li><a href="https://linkedin.com/in/thiago-roberto-alves"><i class="fab fa-linkedin"></i>LinkedIn</a></li>
-                <li><a href="https://github.com/estathidev"><i class="fab fa-github"></i>GitHub</a></li>
-                <li><a href="http://lattes.cnpq.br/2001001221526570"><i class="fas fa-graduation-cap"></i>Lattes</a></li>
-            </ul>
-
-            <h3>Competências</h3>
-            <ul>
-                <li>Automação de Planilhas e Processos</li>
-                <li>Análise e Modelagem de Dados</li>
-                <li>Pesquisa Científica</li>
-                <li>Gestão de Fluxos e Tarefas</li>
-            </ul>
-
-            <h3>Habilidades Técnicas</h3>
-            <ul>
-                <li><strong>Linguagens:</strong><br>R, SQL, JavaScript, Python</li>
-                <li><strong>SQL Avançado:</strong><br>CTEs, Views, Window Functions</li>
-                <li><strong>Estatística:</strong><br>EDA, Probabilidade, Modelagem</li>
-                <li><strong>Ferramentas:</strong><br>Linux, Git, Google Workspace</li>
-            </ul>
-        </div>
-
-        <!-- Conteúdo Principal -->
-        <div class="main">
-            <h1>Thiago Roberto Alves</h1>
-            <div class="subtitle">
-                Estatística e Ciência de Dados (UFPR) | Automação de Processos | SQL, R, Shiny, Google Apps Script<br>
-                <span>Curitiba, Paraná, Brasil</span>
-            </div>
-
-            <!-- Card 1: Resumo -->
-            <div class="card">
-                <h2>Resumo</h2>
-                <div class="item">
-                    <p>Estudante de Estatística e Ciência de Dados (UFPR). Desenvolvo automações e soluções analíticas com <strong>R</strong>, <strong>SQL</strong> e <strong>Google Apps Script</strong>. Busco aplicar modelagem quantitativa e transformar informações brutas em inteligência acionável.</p>
-                </div>
-            </div>
-
-            <!-- Card 2: Experiência -->
-            <div class="card">
-                <h2>Experiência</h2>
-                
-                <div class="item">
-                    <h4>Solution IPD</h4>
-                    <div class="meta">Estagiário de Estatística | Março de 2026 – Presente</div>
-                    <ul>
-                        <li>Atuação no suporte analítico e aplicação de métodos estatísticos para demandas internas e de clientes.</li>
-                        <li>Manipulação, tratamento e modelagem de dados utilizando ferramentas estatísticas e linguagens de programação.</li>
-                    </ul>
-                </div>
-
-                <div class="item">
-                    <h4>Universidade Federal do Paraná</h4>
-                    <div class="meta">Integrante do PET Estatística | Novembro de 2025 – Presente</div>
-                    <ul>
-                        <li>Participação no Programa de Educação Tutorial (PET) do curso de Estatística da UFPR, envolvendo atividades de ensino, pesquisa e extensão.</li>
-                        <li>Atuação em projetos colaborativos, organização de atividades acadêmicas e desenvolvimento de habilidades analíticas.</li>
-                    </ul>
-                </div>
-
-                <div class="item">
-                    <h4>Sameca – Saúde Mental Camarada</h4>
-                    <div class="meta">Coordenador de Dados | Janeiro de 2023 – Presente</div>
-                    <ul>
-                        <li>Desenvolvimento de automações utilizando Google Apps Script e JavaScript para integração de fluxos (Google Forms e Sheets).</li>
-                        <li>Criação de relatórios analíticos para apoio à tomada de decisão em equipes multidisciplinares em ambiente remoto.</li>
-                    </ul>
-                </div>
-
-                <div class="item">
-                    <h4>Iniciação Científica em Física e Meteorologia – UFPR</h4>
-                    <div class="meta">Pesquisador Acadêmico | 2006 – 2007</div>
-                    <ul>
-                        <li>Análise objetiva de dados meteorológicos para identificar padrões na relação interdecadal de precipitação.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Card 3: Formação -->
-            <div class="card">
-                <h2>Formação Acadêmica</h2>
-                
-                <div class="item">
-                    <h4>Universidade Federal do Paraná</h4>
-                    <div class="meta">Bacharelado, Estatística e Ciência de Dados (Jan de 2025 – Dez de 2028)</div>
-                </div>
-
-                <div class="item">
-                    <h4>Universidade Federal do Paraná</h4>
-                    <div class="meta">Bacharelado, Física (Incompleto) (2005 – 2009)</div>
-                </div>
-            </div>
-
-        </div>
-    </div>
+<div class="top-band"></div>
+<div class="content-wrapper">
+<aside class="sidebar">
+<img src="fodo_de_perfil.jpg" alt="Foto de perfil de Thiago Roberto Alves">
+<p class="location">Curitiba, Paraná, Brasil</p>
+<h3>Contato</h3>
+<ul>
+<li><a href="mailto:nevoheiro@gmail.com">nevoheiro@gmail.com</a></li>
+<li><a href="https://www.linkedin.com/in/thiago-roberto-alves">LinkedIn ↗<br>thiago-roberto-alves</a></li>
+<li><a href="https://github.com/estathidev">GitHub ↗<br>estathidev</a></li>
+<li><a href="https://lattes.cnpq.br/2001001221526570">Currículo Lattes ↗</a></li>
+</ul>
+<h3>Competências</h3>
+<ul>
+<li>Análise e modelagem de dados</li>
+<li>Pipelines e qualidade de dados</li>
+<li>Inferência estatística e avaliação de modelos</li>
+<li>Comunicação científica</li>
+</ul>
+<h3>Habilidades técnicas</h3>
+<ul>
+<li><strong>Linguagens</strong><br>R, Python, SQL e JavaScript</li>
+<li><strong>SQL</strong><br>CTEs e funções de janela</li>
+<li><strong>Bases e formatos</strong><br>PostgreSQL/PostGIS, DuckDB, Parquet e MongoDB</li>
+<li><strong>Análise e entrega</strong><br>Next.js, Shiny, Quarto, Git e Linux</li>
+<li><strong>Automação</strong><br>Google Apps Script</li>
+</ul>
+<h3>IA generativa</h3>
+<ul><li>Integração de Codex ao VS Code e Positron e de Gemini ao Antigravity em fluxos de programação assistida por IA.</li></ul>
+</aside>
+<main class="main">
+<h1>Thiago Roberto Alves</h1>
+<div class="subtitle">Estatística e Ciência de Dados (UFPR)<br>R, Python e SQL | IA Generativa</div>
+<div class="card"><h2>Perfil</h2><div class="item">
+      <p>Graduando na UFPR, com o <strong>4º período concluído</strong>. Experiência em pipelines, modelagem estatística e aplicações analíticas na Solution IPD. Integro IA generativa ao desenvolvimento e busco estágio em <strong>Ciência de Dados, Analytics e IA</strong>.</p>
+    </div></div><div class="card"><h2>Experiência</h2><div class="item">
+      <h4>Solution IPD | Estagiário de Estatística</h4>
+      <p class="meta">Março de 2026 – atual</p>
+      <ul>
+        <li>Pipelines em <strong>R, Python e SQL</strong> para ingestão, tratamento e auditoria de dados meteorológicos, com controle de duplicidades e lacunas temporais.</li>
+        <li>Base nacional em <strong>DuckDB e Parquet</strong> com mais de <strong>929 milhões de observações</strong> em 27 UFs, com integração e comparação ao legado PostgreSQL/PostGIS.</li>
+        <li>Modelagem de limiares de chuva com <strong>Tweedie</strong>, máxima verossimilhança, análise de estabilidade e incerteza por perfil de verossimilhança e bootstrap.</li>
+        <li><strong>Regressão logística</strong> para estudar a associação entre chuva e deslizamentos, com validação temporal e avaliação por ROC-AUC, PR-AUC e Brier.</li>
+        <li><strong>Dashboards em Next.js e Shiny</strong>, relatórios Quarto, consultas a MongoDB e automação de análises geotécnicas em Python.</li>
+      </ul>
+      <h4>UFPR — PET Estatística | Integrante</h4>
+      <p class="meta">Novembro de 2025 – atual</p>
+      <p>Participação em projetos de ensino, pesquisa e extensão, atividades acadêmicas e análises colaborativas.</p>
+      <h4>Sameca — Saúde Mental Camarada | Coordenador de Dados</h4>
+      <p class="meta">2023 – 2025</p>
+      <p>Automação de fluxos entre Google Forms e Sheets com JavaScript e Google Apps Script; elaboração de relatórios para apoiar decisões de equipes multidisciplinares.</p>
+    </div></div><div class="card"><h2>Pesquisa e comunicação científica</h2><div class="item">
+      <p><strong>Apresentação oral — 70ª RBRAS, 2026.</strong> “Abordagem computacional para estimação e análise da estabilidade de limiares de precipitação via distribuição Tweedie”. </p>
+    </div></div><div class="card"><h2>Formação</h2><div class="item">
+      <p><strong>Bacharelado em Estatística e Ciência de Dados — UFPR</strong></p>
+      <p class="meta">2025 – conclusão prevista em 2028 · 4º período concluído</p>
+      <p>Base acadêmica em inferência estatística, probabilidade, amostragem, SQL para Ciência de Dados, visualização e projetos de análise de dados.</p>
+    </div></div>
+</main>
 </div>
-
-<script>
-    function gerarPDF() {
-        // Pega o elemento exato que queremos converter (a página)
-        const elemento = document.getElementById('curriculo-conteudo');
-        
-        // Opções de configuração do PDF
-        const opcoes = {
-            margin:       0,
-            filename:     'Thiago_Roberto_Alves_Curriculo.pdf',
-            image:        { type: 'jpeg', quality: 0.98 },
-            html2canvas:  { scale: 2, useCORS: true }, // scale: 2 melhora a resolução
-            jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' },
-            pagebreak:    { mode: 'css', avoid: ['h2', 'h4', '.meta', 'li'] }
-        };
-
-        // Gera e faz o download
-        html2pdf().set(opcoes).from(elemento).save();
-    }
-</script>
+</div>
 </body>
 </html>
