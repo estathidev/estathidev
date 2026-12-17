@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/estathidev/estathidev/blob/main/curriculo.pdf">
+  <a href="https://github.com/estathidev/estathidev/blob/main/thiago_roberto_alves_curriculo.pdf">
     <img src="https://img.shields.io/badge/-Visualizar_Curr%C3%ADculo-2b3a4a?style=for-the-badge&logo=Read-the-Docs&logoColor=white" alt="Visualizar Currículo">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/estathidev/estathidev/main/curriculo.pdf">Abrir / baixar PDF</a> ·
+  <a href="https://raw.githubusercontent.com/estathidev/estathidev/main/thiago_roberto_alves_curriculo.pdf">Abrir / baixar PDF</a> ·
   <a href="https://www.linkedin.com/in/thiago-roberto-alves">LinkedIn</a> ·
   <a href="https://lattes.cnpq.br/2001001221526570">Lattes</a> ·
   <a href="mailto:nevoheiro@gmail.com">E-mail</a>
